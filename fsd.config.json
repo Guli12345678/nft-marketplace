@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/layooops/fsdx/main/schemas/config-schema.json",
+  "autogenerate": true,
+  "namingConvention": {
+    "file": "pascalCase",
+    "folder": "kebabCase",
+    "component": "pascalCase"
+  },
+  "globalSettings": {
+    "scriptingLanguage": "typescript",
+    "styles": {
+      "cssFramework": "standard",
+      "cssInJsFramework": "none",
+      "cssPreprocessor": "css"
+    },
+    "framework": "react",
+    "testing": {
+      "enabled": false,
+      "testFilePostfix": "test"
+    },
+    "stateManagement": {
+      "type": "redux"
+    },
+    "documentation": {
+      "enabled": false,
+      "documentTypes": []
+    }
+  }
+}
