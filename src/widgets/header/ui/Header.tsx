@@ -1,6 +1,6 @@
 import logo from "../../../shared/assets/logo.svg";
-import { GoPerson } from "react-icons/go";
 import { Navigation } from "./Navigation";
+import { PiSignInBold } from "react-icons/pi";
 
 export const Header = () => {
   return (
@@ -11,7 +11,7 @@ export const Header = () => {
         <Navigation />
 
         <div className="w-30 flex items-center justify-center gap-2 bg-[#A259FF] text-white h-14 rounded-[24px]">
-          <GoPerson /> Sign Up
+          <PiSignInBold />
         </div>
       </div>
     </div>
