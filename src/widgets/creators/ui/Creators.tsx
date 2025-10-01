@@ -27,7 +27,7 @@ export const Creators = () => {
             </button>
           </div>
         </div>
-        <div className="lg:flex gap-10 container lg:flex-wrap grid grid-cols-2  ">
+        <div className="lg:flex gap-10 container lg:flex-wrap grid md:grid-cols-2  sm:grid-cols-1 ">
           <div className="bg-[#3B3B3B] lg:w-[240px] lg:h-[260px] h-[120px]  gap-10 flex lg:flex-col items-center rounded-[20px] mt-10 justify-center">
             <div>
               <img
